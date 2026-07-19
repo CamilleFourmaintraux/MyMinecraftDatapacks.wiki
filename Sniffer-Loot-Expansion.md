@@ -1,4 +1,6 @@
-# The Sniffer's Treasures — Loot Reference
+# Camille's Sniffer Loot Expansion — Loot Reference
+
+See [Modrinth page](https://modrinth.com/datapack/camilles-sniffer-loot-expansion).
 
 Complete probability reference for every loot table in the datapack. One table = one section = one table; one entry = one row. Entries for the same item in one table are merged into a single row that lists every conditional weight separately.
 
@@ -30,7 +32,7 @@ Height rule for the Overworld: **Y ≥ 60 = surface, 0–60 = caves, −64 to �
 
 ## Base tables (one guaranteed result per dig)
 
-### `overworld/base_overworld`
+### `overworld/base_overworld.json`
 
 The underground boost (Y ≤ 59 or swamp/mangrove/dark forest) and the mushroom-fields boost never apply at the same time, so three contexts exist:
 
@@ -61,7 +63,7 @@ The underground boost (Y ≤ 59 or swamp/mangrove/dark forest) and the mushroom-
 | Brown Mushroom | 5 + 450 | 45.50% (1 in 2.2) | +450 in mushroom_fields |
 | Red Mushroom | 5 + 450 | 45.50% (1 in 2.2) | +450 in mushroom_fields |
 
-### `nether/base_nether` — nominal total 200
+### `nether/base_nether.json` — nominal total 200
 
 | Item | Weight | Odds | Conditions |
 |------|--------|------|------------|
@@ -71,18 +73,20 @@ The underground boost (Y ≤ 59 or swamp/mangrove/dark forest) and the mushroom-
 | Warped Fungus | 5 (+50 warped_forest) | 2.50% base · 27.50% in warped_forest | base entry: not in basalt_deltas; +50 if warped_forest |
 | Nether Wart | 30 (+50 crimson_forest) | 15.00% base · 40.00% in crimson_forest | +50 if crimson_forest |
 
-### `end/base_end` — nominal total 1
+### `end/base_end.json` — nominal total 1
 
 | Item | Weight | Odds | Conditions |
 |------|--------|------|------------|
 | Chorus Fruit | 1 | 100% | — |
 
-### `modded_dimensions_fallback` — nominal total 2
+### `modded_dimensions_fallback.json` — nominal total 2
 
 | Item | Weight | Odds | Conditions |
 |------|--------|------|------------|
 | Torchflower Seeds | 1 | 50.00% (1 in 2) | — |
 | Pitcher Pod | 1 | 50.00% (1 in 2) | — |
+
+It just fall back to the vanilla drops for any modded dimensions, so at least Sniffers still drop something.
 
 ---
 
@@ -109,7 +113,7 @@ If the block below matches none of these, the pool yields nothing.
 
 ## Overworld — shared treasures
 
-### `common_to_any_overworld_biomes` — nominal total 1000
+### `common_to_any_overworld_biomes.json` — nominal total 1000
 
 Fires in any Overworld biome, at any height.
 
@@ -133,7 +137,7 @@ The pottery sherd entry is a tag (`#minecraft:decorated_pot_sherds`); the 1.50% 
 
 ## Overworld — biome & height tables
 
-### `overworld/surface_generic` — nominal total 1000 · requires Y ≥ 60
+### `overworld/surface_generic.json` — nominal total 1000 · requires Y ≥ 60
 
 Excludes: deep_dark, lush_caves, dripstone_caves, desert, badlands, eroded_badlands, wooded_badlands, beach, mushroom_fields, pale_garden, cold_ocean, deep_cold_ocean, ocean, deep_ocean, lukewarm_ocean, deep_lukewarm_ocean, warm_ocean, stony_peaks, snowy_plains, snowy_taiga, snowy_beach, snowy_slopes, ice_spikes, grove, frozen_peaks, jagged_peaks, frozen_river, frozen_ocean, deep_frozen_ocean.
 
@@ -149,7 +153,7 @@ Excludes: deep_dark, lush_caves, dripstone_caves, desert, badlands, eroded_badla
 
 The two seed rows are tags; each row's chance is split across the items in that tag.
 
-### `overworld/surface_generic_forests` — nominal total 1000 · requires Y ≥ 60
+### `overworld/surface_generic_forests.json` — nominal total 1000 · requires Y ≥ 60
 
 Applies in biomes in `#minecraft:is_forest`.
 
@@ -159,7 +163,7 @@ Applies in biomes in `#minecraft:is_forest`.
 | Stick | 500 | 50.00% (1 in 2) | — |
 | Leaf Litter (1–3) | 100 | 10.00% (1 in 10) | — |
 
-### `overworld/ocean_and_beach` — nominal total 1000 · requires Y ≥ 60
+### `overworld/ocean_and_beach.json` — nominal total 1000 · requires Y ≥ 60
 
 Applies in `#minecraft:is_ocean` or beach / snowy_beach.
 
@@ -180,7 +184,7 @@ Applies in `#minecraft:is_ocean` or beach / snowy_beach.
 
 The ten dead-coral entries each have weight 5 with the identical condition: together 50/1000 = 5.00%, split evenly (0.50% per coral type).
 
-### `overworld/desert_and_badlands` — nominal total 1000 · requires Y ≥ 60
+### `overworld/desert_and_badlands.json` — nominal total 1000 · requires Y ≥ 60
 
 Applies in desert, badlands, eroded_badlands, wooded_badlands.
 
@@ -193,7 +197,7 @@ Applies in desert, badlands, eroded_badlands, wooded_badlands.
 | Red Sand | 30 | 3.00% (1 in 33.3) | biome is badlands, eroded_badlands or wooded_badlands |
 | Terracotta (any color, tag) | 40 | 4.00% (1 in 25) | biome is badlands, eroded_badlands or wooded_badlands |
 
-### `overworld/snowy` — nominal total 1000 · requires Y ≥ 60
+### `overworld/snowy.json` — nominal total 1000 · requires Y ≥ 60
 
 Applies in snowy_plains, snowy_taiga, snowy_beach, snowy_slopes, ice_spikes, grove, frozen_peaks, jagged_peaks, frozen_river, frozen_ocean, deep_frozen_ocean.
 
@@ -204,7 +208,7 @@ Applies in snowy_plains, snowy_taiga, snowy_beach, snowy_slopes, ice_spikes, gro
 | Packed Ice | 35 | 3.50% (1 in 28.6) | — |
 | Blue Ice | 5 | 0.50% (1 in 200) | — |
 
-### `overworld/pale_garden` — nominal total 1000 · requires Y ≥ 60
+### `overworld/pale_garden.json` — nominal total 1000 · requires Y ≥ 60
 
 | Item | Weight | Odds | Conditions |
 |------|--------|------|------------|
@@ -214,7 +218,7 @@ Applies in snowy_plains, snowy_taiga, snowy_beach, snowy_slopes, ice_spikes, gro
 | Resin Clump | 140 | 14.00% (1 in 7.1) | — |
 | Pale Hanging Moss | 280 | 28.00% (1 in 3.6) | — |
 
-### `overworld/caves` — nominal total 1000 · requires Y 0–60, not deep_dark
+### `overworld/caves.json` — nominal total 1000 · requires Y 0–60, not deep_dark
 
 | Item | Weight | Odds | Conditions |
 |------|--------|------|------------|
@@ -227,7 +231,7 @@ Applies in snowy_plains, snowy_taiga, snowy_beach, snowy_slopes, ice_spikes, gro
 | Small Dripleaf | 200 | 20.00% (1 in 5) | biome is lush_caves |
 | Pointed Dripstone | 200 | 20.00% (1 in 5) | biome is dripstone_caves |
 
-### `overworld/deep_caves` — nominal total 1000 · requires Y −64 to −1, not deep_dark
+### `overworld/deep_caves.json` — nominal total 1000 · requires Y −64 to −1, not deep_dark
 
 | Item | Weight | Odds | Conditions |
 |------|--------|------|------------|
@@ -239,7 +243,7 @@ Applies in snowy_plains, snowy_taiga, snowy_beach, snowy_slopes, ice_spikes, gro
 | Small Dripleaf | 200 | 20.00% (1 in 5) | biome is lush_caves |
 | Pointed Dripstone | 200 | 20.00% (1 in 5) | biome is dripstone_caves |
 
-### `overworld/deepdark` — nominal total 1000 · biome deep_dark
+### `overworld/deepdark.json` — nominal total 1000 · biome deep_dark
 
 | Item | Weight | Odds | Conditions |
 |------|--------|------|------------|
@@ -264,7 +268,7 @@ Inside an ancient city both bone entries are eligible, so bone's combined weight
 
 ## Nether
 
-### `nether/nether` — nominal total 1000
+### `nether/nether.json` — nominal total 1000
 
 | Item | Weight | Odds | Conditions |
 |------|--------|------|------------|
@@ -292,7 +296,7 @@ Netherite Scrap: even inside a bastion, the 5% random_chance means 5/1000 × 0.0
 
 ## End
 
-### `end/end` — nominal total 1000
+### `end/end.json` — nominal total 1000
 
 | Item | Weight | Odds | Conditions |
 |------|--------|------|------------|
