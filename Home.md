@@ -31,5 +31,3 @@ My fifth datapack ! A more complex one, sniffer dig up extra loot depending on b
 My sixth datapack ! A very simple one, sheep don't drop wool when killed.
 - See [wiki page](https://github.com/CamilleFourmaintraux/MyMinecraftDatapacks/wiki/Killed-Sheep-Don't-Drop-Wool).
 - See [modrinth page](https://modrinth.com/datapack/killed-sheep-dont-drop-wool).
-
-https://modrinth.com/datapack/killed-sheep-dont-drop-wool
