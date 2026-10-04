@@ -16,3 +16,20 @@ My second datapack ! A very simple one, it just makes the recipes cheaper for th
 My third datapack ! A very simple one, it keeps the rail recipe but gives more in the output and rework the recipe of all other vanilla rails.
 - See [wiki page](https://github.com/CamilleFourmaintraux/MyMinecraftDatapacks/wiki/Cheaper-rails).
 - See [modrinth page](https://modrinth.com/datapack/camilles-cheaper-rails).
+
+## Ressourceful stones
+My forth datapack ! A simple one, breaking stones can give you extra ores.
+- See [wiki page](https://github.com/CamilleFourmaintraux/MyMinecraftDatapacks/wiki/Resourceful-Stones).
+- See [modrinth page](https://modrinth.com/datapack/camilles-resourceful-stones).
+
+## Camille's Sniffer Loot Expansion
+My fifth datapack ! A more complex one, sniffer dig up extra loot depending on biomes and dimensions.
+- See [wiki page](https://github.com/CamilleFourmaintraux/MyMinecraftDatapacks/wiki/Sniffer-Loot-Expansion).
+- See [modrinth page](https://modrinth.com/datapack/camilles-sniffer-loot-expansion).
+
+## Killed Sheep Don't Drop Wool
+My sixth datapack ! A very simple one, sheep don't drop wool when killed.
+- See [wiki page](https://github.com/CamilleFourmaintraux/MyMinecraftDatapacks/wiki/Killed-Sheep-Don't-Drop-Wool).
+- See [modrinth page](https://modrinth.com/datapack/killed-sheep-dont-drop-wool).
+
+https://modrinth.com/datapack/killed-sheep-dont-drop-wool
