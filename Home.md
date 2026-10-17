@@ -32,7 +32,12 @@ My sixth datapack ! A very simple one, sheep don't drop wool when killed.
 - See [wiki page](https://github.com/CamilleFourmaintraux/MyMinecraftDatapacks/wiki/Killed-Sheep-Don't-Drop-Wool).
 - See [modrinth page](https://modrinth.com/datapack/killed-sheep-dont-drop-wool).
 
-## Cheaper rails
+## Craft Flint
 My seventh datapack ! A very simple one, it adds a shapeless recipe to craft flint from two gravels.
 - See [wiki page](https://github.com/CamilleFourmaintraux/MyMinecraftDatapacks/wiki/Craft-flint).
 - See [modrinth page](https://modrinth.com/datapack/craftflint).
+
+## True Stone Tools
+My eight datapack ! A simple one, it updates the recipes of stones tools to use stone and not cobblestone.
+- See [wiki page](https://github.com/CamilleFourmaintraux/MyMinecraftDatapacks/wiki/True-Stone-Tools).
+- See [modrinth page](https://modrinth.com/project/true-stone-tools).
