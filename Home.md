@@ -41,3 +41,8 @@ My seventh datapack ! A very simple one, it adds a shapeless recipe to craft fli
 My eight datapack ! A simple one, it updates the recipes of stones tools to use stone and not cobblestone.
 - See [wiki page](https://github.com/CamilleFourmaintraux/MyMinecraftDatapacks/wiki/True-Stone-Tools).
 - See [modrinth page](https://modrinth.com/project/true-stone-tools).
+
+## Easy Renewable Sand And Gravel
+My ninth datapack ! A very simple one, it adds three shapeless recipe to craft sand, red sand and gravel from each other, making it renewable in some way.
+- See [wiki page](https://github.com/CamilleFourmaintraux/MyMinecraftDatapacks/wiki/Easy-renewable-Sand-And-Gravel).
+- See [modrinth page](https://modrinth.com/datapack/easy-renewable-sand-and-gravel).
