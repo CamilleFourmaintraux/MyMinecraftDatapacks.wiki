@@ -46,3 +46,9 @@ My eight datapack ! A simple one, it updates the recipes of stones tools to use 
 My ninth datapack ! A very simple one, it adds three shapeless recipe to craft sand, red sand and gravel from each other, making it renewable in some way.
 - See [wiki page](https://github.com/CamilleFourmaintraux/MyMinecraftDatapacks/wiki/Easy-renewable-Sand-And-Gravel).
 - See [modrinth page](https://modrinth.com/datapack/easy-renewable-sand-and-gravel).
+
+## Arrows go through glass panes
+My tenth datapack ! It makes arrows go trough glass panes if they have enough velocity.
+- See [wiki page](https://github.com/CamilleFourmaintraux/MyMinecraftDatapacks/wiki/Arrows-go-through-glass-panes).
+- See [modrinth page](https://modrinth.com/datapack/arrows-go-trough-glass-panes).
+
