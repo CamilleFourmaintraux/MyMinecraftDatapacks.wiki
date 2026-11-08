@@ -52,3 +52,20 @@ My tenth datapack ! It makes arrows go trough glass panes if they have enough ve
 - See [wiki page](https://github.com/CamilleFourmaintraux/MyMinecraftDatapacks/wiki/Arrows-go-through-glass-panes).
 - See [modrinth page](https://modrinth.com/datapack/arrows-go-trough-glass-panes).
 
+## Coal ores require stone tools
+My eleventh datapack ! Coal ores now requires a stone pickaxe to be mined, wood pickaxe isn't enough anymore.
+- See [wiki page](https://github.com/CamilleFourmaintraux/MyMinecraftDatapacks/wiki).
+- See [modrinth page](https://modrinth.com/datapack/coal-ores-require-stone-tools).
+
+## Iron ores require copper tool
+My twelveth datapack ! Iron ores now requires a copper pickaxe to be mined, stone pickaxe isn't enough anymore.
+- See [wiki page](https://github.com/CamilleFourmaintraux/MyMinecraftDatapacks/wiki).
+- See [modrinth page](https://modrinth.com/datapack/iron-ores-require-copper-tool).
+
+## Fragile Beds
+My thirteeth datapack ! Beds don't drop anymore when mined, unless you have a tool enchanted with Silk Touch, like glass panes.
+- See [wiki page](https://github.com/CamilleFourmaintraux/MyMinecraftDatapacks/wiki/fragile-beds).
+- See [modrinth page](https://modrinth.com/datapack/fragilebeds).
+
+
+
