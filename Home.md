@@ -54,12 +54,12 @@ My tenth datapack ! It makes arrows go trough glass panes if they have enough ve
 
 ## Coal ores require stone tools
 My eleventh datapack ! Coal ores now requires a stone pickaxe to be mined, wood pickaxe isn't enough anymore.
-- See [wiki page](https://github.com/CamilleFourmaintraux/MyMinecraftDatapacks/wiki).
+- See [wiki page](https://github.com/CamilleFourmaintraux/MyMinecraftDatapacks/wiki/Coal-ores-require-stone-tools).
 - See [modrinth page](https://modrinth.com/datapack/coal-ores-require-stone-tools).
 
 ## Iron ores require copper tool
 My twelveth datapack ! Iron ores now requires a copper pickaxe to be mined, stone pickaxe isn't enough anymore.
-- See [wiki page](https://github.com/CamilleFourmaintraux/MyMinecraftDatapacks/wiki).
+- See [wiki page](https://github.com/CamilleFourmaintraux/MyMinecraftDatapacks/wiki/Iron-ores-require-copper-tool).
 - See [modrinth page](https://modrinth.com/datapack/iron-ores-require-copper-tool).
 
 ## Fragile Beds
