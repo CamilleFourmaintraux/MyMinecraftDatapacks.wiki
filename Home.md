@@ -67,5 +67,7 @@ My thirteeth datapack ! Beds don't drop anymore when mined, unless you have a to
 - See [wiki page](https://github.com/CamilleFourmaintraux/MyMinecraftDatapacks/wiki/fragile-beds).
 - See [modrinth page](https://modrinth.com/datapack/fragilebeds).
 
-
-
+## Sapling to Stick
+My fourteenth datapack ! Any sapling, even modded, can now be crafted into a stick.
+- See [wiki page](https://github.com/CamilleFourmaintraux/MyMinecraftDatapacks/wiki/Sapling-to-Stick).
+- See [modrinth page](https://modrinth.com/datapack/sapling-to-stick).
